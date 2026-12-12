@@ -1,5 +1,5 @@
 body {
-  background-image: url(https://tse3.mm.bing.net/th/id/OIP.WE4eTvS3ibmjrhS5ERHUgAHaKq?w=152&h=182&c=7&r=0&o=5&pid=1.7);
+  background-image: url(https://www.flagcolorcodes.com/download/israel);
   font-family: sans-serif;
   padding: 20px;
 }
@@ -24,15 +24,15 @@ h1, h2, p {
 
 .aboutus {
   width: 80%;
-  background-color: rgb(172, 255, 197);
+  background-color: rgb(23, 105, 181);
   margin-left: auto;
   margin-right: auto;
   padding: 20px;
-  max-width: 500px;
+  max-width: 800px;
 }
 
 img {
-  display: block;
+  display: stretch;
   margin-left: auto;
   margin-right: auto;
   margin-top: -25px;
@@ -40,8 +40,8 @@ img {
 
 hr {
   height: 2px;
-  background-color: brown;
-  border-color: brown;
+  background-color: white;
+  border-color: white;
 }
 
 .bottom-line {
@@ -49,7 +49,7 @@ hr {
 }
 
 h1, h2 {
-  font-family: Impact, serif;
+  font-family: Bookman, serif;
 }
 
 .item p {
@@ -62,11 +62,6 @@ h1, h2 {
 .game, .dessert {
   text-align: left;
   width: 75%;
-}
-
-.price {
-  text-align: right;
-  width: 25%;
 }
 
 /* FOOTER */
