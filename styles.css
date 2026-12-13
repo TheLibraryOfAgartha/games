@@ -1,5 +1,5 @@
 body {
-  background-image: url(https://imgs.search.brave.com/ZZNUkPFPhZQXmEXk-n9w3AoQggvs0fuFuWxVTZ--v0I/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/ZmxhZ2NvbG9yY29k/ZXMuY29tL2RhdGEv/ZmxhZy1vZi1pc3Jh/ZWwucG5n);
+  background-image: israel-flag.png;
   font-family: sans-serif;
   padding: 20px;
 }
@@ -28,7 +28,7 @@ h1, h2, p {
   margin-left: auto;
   margin-right: auto;
   padding: 20px;
-  max-width: 800px;
+  max-width: 600px;
 }
 
 img {
